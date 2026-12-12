@@ -101,13 +101,31 @@ A pure CNN policy that plays like a search agent, with no search at inference.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ChrisLee1901&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChrisLee1901&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
+  <img src="profile/stats-light.svg" alt="GitHub stats" height="170"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/langs-dark.svg">
+  <img src="profile/langs-light.svg" alt="Top languages" height="170"/>
+</picture>
 
-<img src="https://streak-stats.demolab.com?user=ChrisLee1901&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ChrisLee1901&hide_border=true&theme=tokyonight">
+  <img src="https://streak-stats.demolab.com?user=ChrisLee1901&hide_border=true" alt="GitHub streak" />
+</picture>
 
-<img src="https://raw.githubusercontent.com/ChrisLee1901/ChrisLee1901/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
+  <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar" width="100%"/>
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChrisLee1901/ChrisLee1901/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ChrisLee1901/ChrisLee1901/output/github-contribution-grid-snake.svg" alt="Snake eating my contributions" width="100%"/>
+</picture>
+
+<img src="https://img.shields.io/github/last-commit/ChrisLee1901/ChrisLee1901?label=profile+updated&color=7aa2f7&style=flat-square" alt="Last updated"/>
 
 </div>
 
