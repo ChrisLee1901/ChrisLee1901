@@ -29,8 +29,8 @@
 <g class="t">
 <text class="r1" x="60" y="112" font-size="24" fill="#9aa5ce">Hi there, I'm</text>
 <text class="r2" x="60" y="178" font-size="62" font-weight="800" fill="url(#ac)">Le Nguyen Thien Danh</text>
-<text class="r3" x="60" y="228" font-size="26" fill="#c0caf5">AI Engineer · LLM agents · RAG · Cloud<tspan class="cur" fill="#7aa2f7"> ▌</tspan></text>
-<text class="r3" x="60" y="276" font-size="17" fill="#7982a9">FPT University · GPA 3.55 / 4.0 · Ho Chi Minh City</text>
+<text class="r3" x="60" y="228" font-size="26" fill="#c0caf5">AI Engineer<tspan class="cur" fill="#7aa2f7"> ▌</tspan></text>
+<text class="r3" x="60" y="276" font-size="17" fill="#7982a9">FPT University · Ho Chi Minh City</text>
 </g>
 <g transform="translate(790 78)">
 <g class="float">
@@ -50,5 +50,4 @@
 <g class="arm"><rect x="46" y="120" width="40" height="14" rx="7" fill="#b9c3f2"/><circle cx="88" cy="127" r="10" fill="#e8ecff"/></g>
 </g>
 </g>
-<g class="t" transform="translate(700 318)"><text x="90" y="0" text-anchor="middle" font-size="13" fill="#565f89">Bit · my robot mascot</text></g>
 </svg>

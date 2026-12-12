@@ -17,7 +17,7 @@ I'm an **AI Engineering student at FPT University** (50% full-tuition scholarshi
 I work with **LLMs, AI agents, RAG and cloud**. I'm looking for an **AI Engineer internship or fresher role** where I can keep building and improving real systems.
 
 - 🔭 Now: LLM agents with verifiable outputs, RAG over legal text, cloud-native AI apps
-- 🌱 Learning: reinforcement learning, evaluation methods for LLM systems
+- 🌱 Learning: agentic AI, MCP (Model Context Protocol) and evaluation of LLM systems
 - 💬 Ask me about: RAG, tool-calling agents, computer vision, AWS
 
 ## 🧰 Tech stack
@@ -105,6 +105,8 @@ A pure CNN policy that plays like a search agent, with no search at inference.
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChrisLee1901&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=ChrisLee1901&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img src="https://raw.githubusercontent.com/ChrisLee1901/ChrisLee1901/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions" width="100%"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChrisLee1901&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
 
