@@ -24,7 +24,7 @@ I work with **LLMs, AI agents, RAG and cloud**. I'm looking for an **AI Engineer
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,pytorch,tensorflow,sklearn,opencv,pandas,numpy,fastapi,spring,nextjs,react,postgres,aws,docker,githubactions,git,vercel,supabase&perline=10" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=python,ts,js,pytorch,tensorflow,sklearn,opencv,fastapi,spring,nextjs,react,postgres,aws,docker,githubactions,git,vercel,supabase&perline=10" alt="Tech stack"/>
 
 </div>
 
