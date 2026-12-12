@@ -108,7 +108,6 @@ A pure CNN policy that plays like a search agent, with no search at inference.
 
 <img src="https://raw.githubusercontent.com/ChrisLee1901/ChrisLee1901/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions" width="100%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChrisLee1901&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
 
 </div>
 
