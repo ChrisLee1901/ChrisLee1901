@@ -28,11 +28,11 @@
 </g></g>
 <g class="t">
 <text class="r1" x="60" y="112" font-size="24" fill="#9aa5ce">Hi there, I'm</text>
-<text class="r2" x="60" y="178" font-size="62" font-weight="800" fill="url(#ac)">Le Nguyen Thien Danh</text>
+<text class="r2" x="60" y="178" font-size="54" font-weight="800" fill="url(#ac)">Le Nguyen Thien Danh</text>
 <text class="r3" x="60" y="228" font-size="26" fill="#c0caf5">AI Engineer<tspan class="cur" fill="#7aa2f7"> ▌</tspan></text>
 <text class="r3" x="60" y="276" font-size="17" fill="#7982a9">FPT University · Ho Chi Minh City</text>
 </g>
-<g transform="translate(790 78)">
+<g transform="translate(842 78)">
 <g class="float">
 <ellipse cx="0" cy="206" rx="62" ry="9" fill="#000" opacity=".25"/>
 <line x1="0" y1="14" x2="0" y2="-14" stroke="#9aa5ce" stroke-width="5" stroke-linecap="round"/>
