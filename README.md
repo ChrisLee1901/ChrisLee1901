@@ -1,74 +1,125 @@
-# Hi there, I'm Chris Lee! 👋
-
-## 🚀 About Me
-I'm studying **Data Science** and **Software Developer** who loves solving complex problems through code and data. I enjoy exploring new technologies, building practical applications, and turning ideas into reality through programming and analytics.
-
-## 🔧 Technologies & Tools
-
-### Programming Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=Python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-### Data Science & Analytics
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/-Scikit%20Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-### AI & Machine Learning
-![Google AI](https://img.shields.io/badge/-Gemini%20AI-4285F4?style=flat-square&logo=google&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Kaggle](https://img.shields.io/badge/-Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
-## 📊 Recent Projects
-
-### 🏆 [Kaggle Competitions](https://github.com/ChrisLee1901/kaggle)
-Collection of machine learning solutions and data science competitions, showcasing various ML techniques and problem-solving approaches.
-
-### ⚽ [Football Analysis](https://github.com/ChrisLee1901/football_analysis)
-Sports analytics project analyzing football data with statistical modeling and data visualization to extract meaningful insights from match statistics.
-
-### 📄 [RAG PDF Reader with Gemini](https://github.com/ChrisLee1901/Rag-read-pdf-file-using-gemini)
-AI-powered document processing application using Retrieval-Augmented Generation (RAG) and Google's Gemini AI to intelligently read and analyze PDF files.
-
-### 🎮 [Rock Paper Scissors Game](https://github.com/ChrisLee1901/rock_paper_scissor_game)
-Interactive game implementation with clean code structure and user-friendly interface, demonstrating fundamental programming concepts.
-
-## 📈 GitHub Activity
-
 <div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChrisLee1901&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChrisLee1901&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+<img src="assets/banner.svg" alt="Le Nguyen Thien Danh - AI Engineer, with mascot Bit" width="100%"/>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChrisLee1901&theme=tokyonight&hide_border=true)
+<a href="https://github.com/ChrisLee1901"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=AI+Engineering+student+%40+FPT+University;I+build+LLM+agents+and+RAG+systems;I+evaluate+honestly%2C+with+held-out+sets;Cloud+Intern+%40+First+Cloud+AI+Journey+(AWS);Looking+for+an+AI+Engineer+internship" alt="Typing SVG"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=ChrisLee1901&label=Profile+views&color=7aa2f7&style=flat-square" alt="Profile views"/>
+<a href="https://www.linkedin.com/in/l%C3%AA-nguy%E1%BB%85n-thi%C3%AAn-danh-9b621a360"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:thiendanh190105@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
-### 💻 Languages & Technologies
-Based on my repositories: **Jupyter Notebook**, **Python**, **TypeScript**, **JavaScript**, **CSS**, **HTML**
+## 👋 About me
 
-## 🌱 Currently Working On
-- 🏆 **Competitive Data Science** - Participating in Kaggle competitions and ML challenges
-- ⚽ **Sports Analytics** - Analyzing sports data for insights and predictions
-- 🤖 **AI Document Processing** - Building RAG systems with modern AI models
-- 🎮 **Interactive Applications** - Creating engaging user experiences with clean code
-- 📊 **Data Visualization** - Transforming complex data into meaningful visual stories
+I'm an **AI Engineering student at FPT University** (50% full-tuition scholarship, GPA **3.55/4.0**, graduating May 2027). I like taking a project from an idea all the way to something **deployed and tested**, and I care about being honest with results: held-out eval sets, pre-registered gates, and logged failures.
 
-## 📫 Let's Connect!
-- 💼 Open to collaboration on data science and software development projects
-- 🎯 Always eager to learn new technologies and methodologies
-- 📧 Feel free to reach out for discussions about data science, statistics, or software development
+I work with **LLMs, AI agents, RAG and cloud**. I'm looking for an **AI Engineer internship or fresher role** where I can keep building and improving real systems.
 
----
+- 🔭 Now: LLM agents with verifiable outputs, RAG over legal text, cloud-native AI apps
+- 🌱 Learning: reinforcement learning, evaluation methods for LLM systems
+- 💬 Ask me about: RAG, tool-calling agents, computer vision, AWS
 
-⭐️ From [ChrisLee1901](https://github.com/ChrisLee1901)
+## 🧰 Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,pytorch,tensorflow,sklearn,opencv,pandas,numpy,fastapi,spring,nextjs,react,postgres,aws,docker,githubactions,git,vercel,supabase&perline=10" alt="Tech stack"/>
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, TypeScript, SQL |
+| **AI / ML** | PyTorch, TensorFlow, Hugging Face, Scikit-learn, OpenCV, reinforcement learning |
+| **LLM** | Tool-calling agents, RAG, llama.cpp, Vercel AI SDK, MCP, Gemini, Amazon Bedrock |
+| **Data** | Pandas, NumPy, Matplotlib, Jupyter |
+| **Backend & Cloud** | Spring Boot, FastAPI, REST, PostgreSQL / pgvector, AWS (ECS, RDS, S3, CloudFront, Cognito, CDK) |
+| **Tools** | Git, Docker, GitHub Actions (CI/CD), VS Code |
+
+## 💼 Experience
+
+**☁️ FCJ Cloud Intern · First Cloud AI Journey (AWS Study Group)** · *Jan 2026 – Jun 2026*
+Contributed to [**MyFit**](https://github.com/ChrisLee1901/aws-myfit-project-final-repo), a cloud-native fitness platform with an AI coach.
+- Full-stack delivery: **18 REST controllers, 23 React Native screens, 7 Flyway migrations**.
+- AWS Cognito auth, S3 + CloudFront media, and a Bedrock fitness coach (Claude 3.5 Haiku, 12-turn sliding context).
+- ECS Fargate behind an ALB, ECR images, GitHub Actions for lint/test/build/rolling updates; infrastructure as code with **AWS CDK**.
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ [Vietnamese Labor Law RAG](https://github.com/ChrisLee1901/vn-labor-law-rag) · [Demo](https://vn-labor-law-rag.vercel.app/)
+Cited, date-aware legal Q&A on a fully self-hosted LLM stack (Qwen3-8B).
+- Hybrid retrieval: Postgres FTS + pgvector fused by RRF, reranker
+- Effective-date aware: picks the law valid on the question's date
+- **98.7%** refusal accuracy · **87%** citation recall on 80 held-out questions
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 [Én: Vietnam Trip-Planning Agent](https://github.com/ChrisLee1901/vn-trip-agent) · [Demo](https://vn-trip-agent.vercel.app)
+Free-text request to a verified day-by-day itinerary, at zero running cost.
+- The model picks place IDs; code computes times, costs, routes; a validator checks them
+- **89.3%** pass@1 · **0%** invented places · **0%** false-valid plans
+- 313 unit tests, Playwright e2e, bilingual VI/EN UI with an animated mascot
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 [FarmOps AI](https://github.com/emanhthangngot/Smart_Watering_IOT) · *team*
+Trust-aware smart irrigation: MQTT telemetry to safe, traceable plans.
+- FastAPI + PostgreSQL/Supabase, outbox for offline recovery
+- Deterministic trust engine + multi-agent planner with an audit trail
+- 216 test functions; decisions route to AUTO / PROPOSE / INVESTIGATE
+
+</td>
+<td width="50%" valign="top">
+
+### 💣 [Bomberman RL Agent](https://github.com/SuperZiggs/BomberMan) · *team*
+A pure CNN policy that plays like a search agent, with no search at inference.
+- Search distillation, Actor-Critic CNN in PyTorch
+- **92.25%** ActiveWR vs RuleBot (+10.5pp, CI95 [6.5, 14.5])
+- Pre-registered gates, fresh test seeds, failed runs logged
+
+</td>
+</tr>
+</table>
+
+**More:**
+⚽ [Football Analysis](https://github.com/ChrisLee1901/football_analysis) (YOLO, K-means teams, optical flow, perspective transform) ·
+📅 Smart Academic Planner (NAVER Vietnam AI Hackathon 2025, Gemini + React 19) ·
+📄 [RAG PDF Reader with Gemini](https://github.com/ChrisLee1901/Rag-read-pdf-file-using-gemini) ·
+🏆 [Kaggle solutions](https://github.com/ChrisLee1901/kaggle) ·
+🎮 [Rock Paper Scissors](https://github.com/ChrisLee1901/rock_paper_scissor_game)
+
+## 📈 GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ChrisLee1901&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChrisLee1901&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=ChrisLee1901&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChrisLee1901&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
+
+</div>
+
+## 📫 Let's connect
+
+- 💼 Open to AI Engineer internships / fresher roles and to collaborating on AI projects
+- 📧 [thiendanh190105@gmail.com](mailto:thiendanh190105@gmail.com)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/l%C3%AA-nguy%E1%BB%85n-thi%C3%AAn-danh-9b621a360)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt=""/>
 
 *"Data is the new oil, but insights are the refined fuel that drives innovation."*
+
+</div>
